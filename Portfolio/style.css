@@ -1,0 +1,203 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+}
+
+
+header{
+background:#0f172a;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 5%;
+}
+
+.logo{
+color:white;
+font-size:24px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#06b0f9;
+}
+
+.bigger{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(134deg,#2563eb,#0f172a);
+color:white;
+padding:20px;
+}
+
+.bigger h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.bigger h2{
+height:40px;
+color:#93c5fd;
+}
+
+.bigger b{
+max-width:700px;
+margin:20px auto;
+line-height:1.6;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:white;
+color:#2563eb;
+border-radius:8px;
+text-decoration:none;
+margin:10px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid white;
+color:white;
+}
+
+section{
+padding:90px 10%;
+}
+
+section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:36px;
+}
+
+.edu-card,
+.project-card,
+.skill-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.skills-grid,
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.bar{
+height:10px;
+background:#ddd;
+border-radius:10px;
+margin-top:10px;
+}
+
+.bar span{
+display:block;
+height:100%;
+background:#2563eb;
+border-radius:10px;
+}
+
+.project-card{
+transition:.4s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.achievement-list{
+max-width:700px;
+margin:auto;
+line-height:2;
+}
+
+.contact-info{
+text-align:center;
+line-height:2.5;
+font-size:18px;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+margin-top:10px;
+}
+
+.bigger h1{
+font-size:35px;
+}
+
+section{
+padding:70px 5%;
+}
+}
