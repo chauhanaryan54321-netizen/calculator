@@ -1,16 +1,16 @@
 const songs = [
 {
-    title: "Song One",
+    title: "aar_music-bollywood",
     artist: "Artist A",
     src: "songs/song1.mp3"
 },
 {
-    title: "Song Two",
+    title: "kontraa-dooriyan",
     artist: "Artist B",
     src: "songs/song2.mp3"
 },
 {
-    title: "Song Three",
+    title: "rahulsapkal-trending",
     artist: "Artist C",
     src: "songs/song3.mp3"
 }
@@ -149,4 +149,15 @@ songs.forEach((song,index)=>{
 
     playlist.appendChild(li);
 
+});
+
+document.getElementById("fileInput").addEventListener("change", function(e) {
+
+    const file = e.target.files[0];
+
+    if(file){
+        audio.src = URL.createObjectURL(file);
+        title.textContent = file.name;
+        artist.textContent = "Local File";
+    }
 });
