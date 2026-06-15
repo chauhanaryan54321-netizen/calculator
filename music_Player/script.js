@@ -2,7 +2,7 @@ const songs = [
 {
     title: "aar_music-bollywood",
     artist: "Artist A",
-    src: "songs/song1.mp3"
+    src: "music_Player\songs\aar_music-bollywood-punjabi-music-bhangra-beat-319889.mp3"
 },
 {
     title: "kontraa-dooriyan",
@@ -156,3 +156,13 @@ document.getElementById("fileInput").addEventListener("change", function(e) {
         artist.textContent = "Local File";
     }
 });
+const audio = new Audio();
+let currentSong = 0;
+function loadSong(index) {
+    audio.src = songs[index].src;
+
+    document.getElementById("tittle").textContent = songs[index].tittle;
+    document.getElementById("artist").textContent = songs[index].artist;
+
+}
+loadSong(currentSong);
