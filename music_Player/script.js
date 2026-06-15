@@ -80,22 +80,18 @@ prevBtn.addEventListener("click", () => {
 
 audio.addEventListener("timeupdate", () => {
 
-    progress.value =
-    (audio.currentTime / audio.duration) * 100 || 0;
+    progress.value = (audio.currentTime / audio.duration) * 100 || 0;
 
-    currentTime.textContent =
-    formatTime(audio.currentTime);
+    currentTime.textContent = formatTime(audio.currentTime);
 });
 
 audio.addEventListener("loadedmetadata", () => {
-    duration.textContent =
-    formatTime(audio.duration);
-});
+    duration.textContent = formatTime(audio.duration);
+}); 
 
 progress.addEventListener("input", () => {
 
-    audio.currentTime =
-    (progress.value / 100) * audio.duration;
+    audio.currentTime = (progress.value / 100) * audio.duration;
 
 });
 
@@ -133,8 +129,7 @@ songs.forEach((song,index)=>{
 
     let li = document.createElement("li");
 
-    li.textContent =
-    `${song.title} - ${song.artist}`;
+    li.textContent = `${song.title} - ${song.artist}`;
 
     li.addEventListener("click",()=>{
 
